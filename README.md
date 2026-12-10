@@ -4,6 +4,10 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://26-rahulsaxena.github.io/Portfolio/)
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/26-rahulsaxena/26-rahulsaxena/main/assets/banner.png" width="100%" alt="Build for the web">
+</p>
+
 ---
 
 ## 🚀 What I'm building
