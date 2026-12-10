@@ -45,5 +45,8 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-f5a524?style=flat-square&logo=githubpages&logoColor=black)](https://26-rahulsaxena.github.io/Portfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/26-rahulsaxena)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rahulsaxena1104/)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/RahulSa19876895)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:28-rahul.saxena@fiib.edu.in)
 
 <sub>Project work is for learning and education. Nothing here is investment advice.</sub>
