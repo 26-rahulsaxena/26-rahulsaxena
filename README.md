@@ -1,11 +1,11 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1200&color=E6EDF3&center=false&vCenter=true&width=600&height=50&lines=Hi%2C+I%27m+Rahul+Saxena" alt="Hi, I'm Rahul Saxena" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1200&color=1F2328&center=false&vCenter=true&width=600&height=50&lines=Hi%2C+I%27m+Rahul+Saxena" alt="Hi, I'm Rahul Saxena" />
 </p>
 
 **PGDM-FM** student focused on **finance, valuation and building useful tools**. I like turning messy financial data into clear dashboards, and I use AI tools like Claude and ChatGPT to build faster and learn deeper.
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=E6EDF3&center=true&vCenter=true&width=760&height=60&lines=Finance+%26+Valuation+Student;Building+Useful+Tools;Turning+Messy+Data+Into+Clear+Dashboards" alt="Typing animation: Finance & Valuation Student, Building Useful Tools, Turning Messy Data Into Clear Dashboards" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=1F2328&center=true&vCenter=true&width=760&height=60&lines=Finance+%26+Valuation+Student;Building+Useful+Tools;Turning+Messy+Data+Into+Clear+Dashboards" alt="Typing animation: Finance & Valuation Student, Building Useful Tools, Turning Messy Data Into Clear Dashboards" />
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://26-rahulsaxena.github.io/Portfolio/)
