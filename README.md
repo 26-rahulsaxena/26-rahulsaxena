@@ -1,4 +1,6 @@
-# Hi, I'm Rahul Saxena 👋
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1200&color=E6EDF3&center=false&vCenter=true&width=600&height=50&lines=Hi%2C+I%27m+Rahul+Saxena" alt="Hi, I'm Rahul Saxena" />
+</p>
 
 **PGDM-FM** student focused on **finance, valuation and building useful tools**. I like turning messy financial data into clear dashboards, and I use AI tools like Claude and ChatGPT to build faster and learn deeper.
 
