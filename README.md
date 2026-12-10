@@ -1,0 +1,49 @@
+# Hi, I'm Rahul Saxena 👋
+
+**PGDM-FM** student focused on **finance, valuation and building useful tools**. I like turning messy financial data into clear dashboards, and I use AI tools like Claude and ChatGPT to build faster and learn deeper.
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://26-rahulsaxena.github.io/Portfolio/)
+
+---
+
+## 🚀 What I'm building
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| **[Portfolio](https://github.com/26-rahulsaxena/Portfolio)** | Personal e-portfolio with research, projects, gallery and contact pages | HTML · CSS · JavaScript | [Live](https://26-rahulsaxena.github.io/Portfolio/) |
+| **[Polycab Dashboard](https://github.com/26-rahulsaxena/Polycab_dashboard)** | Interactive financial dashboard for Polycab India (FY18–FY26): statements, ratios, segments, peers and share price | Python · Streamlit | [Live](https://26-rahulsaxena.github.io/Polycab_dashboard/) |
+| **[Almanac](https://github.com/26-rahulsaxena/Almanac)** | Web app built with Next.js and TypeScript | Next.js · TypeScript | [Live](https://almanac-tau-orcin.vercel.app) |
+| **[Talent Auction](https://github.com/26-rahulsaxena/Talent-auctionn)** | Browser-based talent auction game | HTML | [Repo](https://github.com/26-rahulsaxena/Talent-auctionn) |
+| **[Sourav Tours & Travels](https://github.com/26-rahulsaxena/sourav-tours-site)** | Website for a travel business | CSS · HTML | [Repo](https://github.com/26-rahulsaxena/sourav-tours-site) |
+
+---
+
+## 🧰 Toolkit
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+**Focus areas:** Financial analysis · Equity valuation · Data visualisation · AI-assisted development
+
+---
+
+## 📚 Currently
+
+- Building financial models and valuation case studies
+- Learning how to ship small web apps end to end
+- Exploring how LLMs can support research and analysis (with a healthy dose of skepticism)
+
+---
+
+## 📫 Connect
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-f5a524?style=flat-square&logo=githubpages&logoColor=black)](https://26-rahulsaxena.github.io/Portfolio/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/26-rahulsaxena)
+
+<sub>Project work is for learning and education. Nothing here is investment advice.</sub>
