@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/26-rahulsaxena/26-rahulsaxena/main/assets/banner.png" width="100%" alt="Build for the web">
+</p>
+
 <p align="left">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=34&pause=1200&color=1F2328&center=false&vCenter=true&width=600&height=50&lines=Hi%2C+I%27m+Rahul+Saxena" alt="Hi, I'm Rahul Saxena" />
 </p>
@@ -9,10 +13,6 @@
 </p>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-26--rahulsaxena.github.io-f5a524?style=for-the-badge)](https://26-rahulsaxena.github.io/Portfolio/)
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/26-rahulsaxena/26-rahulsaxena/main/assets/banner.png" width="100%" alt="Build for the web">
-</p>
 
 ---
 
