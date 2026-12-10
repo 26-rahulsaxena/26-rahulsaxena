@@ -13,8 +13,8 @@
 | **[Portfolio](https://github.com/26-rahulsaxena/Portfolio)** | Personal e-portfolio with research, projects, gallery and contact pages | HTML · CSS · JavaScript | [Live](https://26-rahulsaxena.github.io/Portfolio/) |
 | **[Polycab Dashboard](https://github.com/26-rahulsaxena/Polycab_dashboard)** | Interactive financial dashboard for Polycab India (FY18–FY26): statements, ratios, segments, peers and share price | Python · Streamlit | [Live](https://26-rahulsaxena.github.io/Polycab_dashboard/) |
 | **[Almanac](https://github.com/26-rahulsaxena/Almanac)** | Web app built with Next.js and TypeScript | Next.js · TypeScript | [Live](https://almanac-tau-orcin.vercel.app) |
-| **[Talent Auction](https://github.com/26-rahulsaxena/Talent-auctionn)** | Browser-based talent auction game | HTML | [Repo](https://github.com/26-rahulsaxena/Talent-auctionn) |
-| **[Sourav Tours & Travels](https://github.com/26-rahulsaxena/sourav-tours)** | Website, enquiry chatbot and staff dashboard for a travel business | CSS · HTML · Python | [Live](https://26-rahulsaxena.github.io/sourav-tours-site/) · [Repo](https://github.com/26-rahulsaxena/sourav-tours) |
+| **[Talent Auction](https://github.com/26-rahulsaxena/Talent-auctionn)** | Browser-based talent auction game | HTML | [Live](https://26-rahulsaxena.github.io/Talent-auctionn/) |
+| **[Sourav Tours & Travels](https://github.com/26-rahulsaxena/sourav-tours)** | Website, enquiry chatbot and staff dashboard for a travel business | CSS · HTML · Python | [Live](https://26-rahulsaxena.github.io/sourav-tours-site/) |
 
 ---
 
